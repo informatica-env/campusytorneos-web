@@ -1,0 +1,1142 @@
+{
+ "home": [
+  {
+   "type": "hero",
+   "anniversary": "5th Anniversary",
+   "dates": "1–6 · 8–13<br/>JUNE 2027",
+   "subtitle": "Bizkaia · Lezama",
+   "claim": null,
+   "badge": {
+    "tag": "New date",
+    "text": "2–4 July",
+    "href": "/julio/"
+   },
+   "cta": {
+    "label": "Register now",
+    "href": "/inscripcion/"
+   },
+   "poster": "/nueva/assets/img/ui/poster27-1920.webp",
+   "video": {
+    "sm": "/nueva/assets/video/hero27-960.mp4",
+    "lg": "/nueva/assets/video/hero27-1600.mp4"
+   },
+   "youtubeId": "giE9mxKMYSk"
+  },
+  {
+   "type": "stats",
+   "variant": "card",
+   "kicker": "5th Anniversary",
+   "title": "Five years of tournament<br/>in numbers",
+   "lead": "AC CUP in numbers.",
+   "image": "/nueva/assets/img/jugadores/laporte-trofeo-2027-sm.webp",
+   "items": [
+    {
+     "value": 1422,
+     "prefix": null,
+     "label": "Teams"
+    },
+    {
+     "value": 3500,
+     "prefix": "+",
+     "label": "Matches"
+    },
+    {
+     "value": 20106,
+     "prefix": null,
+     "label": "Players"
+    },
+    {
+     "value": 78000,
+     "prefix": "+",
+     "label": "Spectators"
+    }
+   ],
+   "cta": {
+    "label": "Be part of the 5th edition",
+    "href": "/inscripcion/"
+   }
+  },
+  {
+   "type": "gallery",
+   "title": "Tournament<br/>moments",
+   "kicker": null,
+   "aftermoviesLabel": "Watch the aftermovies",
+   "aftermovies": [
+    {
+     "year": "2026",
+     "label": "Official aftermovie",
+     "youtubeId": "k3Wdx1eHono"
+    },
+    {
+     "year": "2025",
+     "label": "Official aftermovie",
+     "youtubeId": "i53hfukZS6k"
+    },
+    {
+     "year": "2024",
+     "label": "Official aftermovie",
+     "youtubeId": "WncXNzLmf6Q"
+    },
+    {
+     "year": "2023",
+     "label": "Official aftermovie",
+     "youtubeId": "vDpvROUwmiw"
+    }
+   ],
+   "images": [
+    {
+     "src": "/nueva/assets/img/photos/lz-vestuario-salida.webp",
+     "alt": ""
+    },
+    {
+     "src": "/nueva/assets/img/photos/lz-familias.webp",
+     "alt": ""
+    },
+    {
+     "src": "/nueva/assets/img/photos/20240607_ACCUP_Lezama-34.webp",
+     "alt": ""
+    },
+    {
+     "src": "/nueva/assets/img/photos/lz-medallas.webp",
+     "alt": ""
+    },
+    {
+     "src": "/nueva/assets/img/photos/lz-arco-grada.webp",
+     "alt": ""
+    },
+    {
+     "src": "/nueva/assets/img/photos/lz-equipos-camino.webp",
+     "alt": ""
+    },
+    {
+     "src": "/nueva/assets/img/photos/JAG00407.webp",
+     "alt": ""
+    },
+    {
+     "src": "/nueva/assets/img/photos/JAG00099.webp",
+     "alt": ""
+    },
+    {
+     "src": "/nueva/assets/img/photos/lz-arco-hinchable.webp",
+     "alt": ""
+    },
+    {
+     "src": "/nueva/assets/img/photos/sm-nino-grada.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "tournament",
+   "kicker": "AC CUP 2027",
+   "title": "A unique tournament<br/><span class=\"red\">tailored to you</span>",
+   "lead": "AC CUP is split into <b>two tournament weeks</b> to offer an experience tailored to each age group. Venues across Bizkaia and <b>every final at Lezama</b>, Athletic Club’s training ground. Choose yours.",
+   "keys": [],
+   "dates": [
+    {
+     "when": "1–6 June",
+     "who": "Benjamín · Alevín · Infantil",
+     "groups": [
+      {
+       "title": "11-a-side",
+       "items": [
+        {
+         "age": "U14",
+         "name": "Infantil",
+         "years": "2013",
+         "female": false
+        },
+        {
+         "age": "U13",
+         "name": "Infantil",
+         "years": "2014",
+         "female": false
+        }
+       ]
+      },
+      {
+       "title": "7-a-side",
+       "items": [
+        {
+         "age": "U12",
+         "name": "Alevín",
+         "years": "2015",
+         "female": false
+        },
+        {
+         "age": "U11",
+         "name": "Alevín",
+         "years": "2016",
+         "female": false
+        },
+        {
+         "age": "Fem",
+         "name": "Alevín",
+         "years": "2015/2016",
+         "female": true
+        },
+        {
+         "age": "U10",
+         "name": "Benjamín",
+         "years": "2017",
+         "female": false
+        },
+        {
+         "age": "U9",
+         "name": "Benjamín",
+         "years": "2018",
+         "female": false
+        },
+        {
+         "age": "Fem",
+         "name": "Infantil",
+         "years": "2013/2014",
+         "female": true
+        }
+       ]
+      }
+     ],
+     "cta": {
+      "label": "Register your team · 1–6 June",
+      "href": "/inscripcion/"
+     },
+     "note": null
+    },
+    {
+     "when": "8–13 June",
+     "who": "Cadete · Juvenil",
+     "groups": [
+      {
+       "title": "11-a-side",
+       "items": [
+        {
+         "age": "U16",
+         "name": "Cadete",
+         "years": "2011",
+         "female": false
+        },
+        {
+         "age": "U15",
+         "name": "Cadete",
+         "years": "2012",
+         "female": false
+        },
+        {
+         "age": "Fem",
+         "name": "Cadete",
+         "years": "2011/2012",
+         "female": true
+        },
+        {
+         "age": "U19",
+         "name": "Juvenil",
+         "years": "",
+         "female": false
+        }
+       ]
+      }
+     ],
+     "cta": {
+      "label": "Register your team · 8–13 June",
+      "href": "/inscripcion/"
+     },
+     "note": null
+    }
+   ],
+   "dossierLabel": "Download the brochure"
+  },
+  {
+   "type": "structure",
+   "kicker": "The structure",
+   "title": "How AC CUP is played",
+   "cards": [
+    {
+     "kind": "ticket",
+     "tag": "Ticket · Teams",
+     "big": "3+1",
+     "title": "Matches + knockout stage",
+     "text": "Guaranteed minimum",
+     "stub": "Guaranteed matches",
+     "number": "Nº 1898"
+    },
+    {
+     "kind": "postal",
+     "image": {
+      "src": "/nueva/assets/img/photos/lz-panoramica.webp",
+      "alt": ""
+     },
+     "greet": "Greetings from",
+     "place": "Lezama",
+     "big": "1",
+     "title": "Guaranteed match at Lezama",
+     "text": "Every team will play at Athletic Club’s own facilities"
+    },
+    {
+     "kind": "calendar",
+     "month": "June",
+     "year": "2027",
+     "big": "6",
+     "title": "Tournament days",
+     "text": "Tuesday to Sunday",
+     "weekdays": [
+      "M",
+      "T",
+      "W",
+      "T",
+      "F",
+      "S",
+      "S"
+     ],
+     "days": [
+      null,
+      {
+       "d": 1,
+       "on": true,
+       "local": true,
+       "weekend": false
+      },
+      {
+       "d": 2,
+       "on": true,
+       "local": true,
+       "weekend": false
+      },
+      {
+       "d": 3,
+       "on": true,
+       "local": true,
+       "weekend": false
+      },
+      {
+       "d": 4,
+       "on": true,
+       "local": false,
+       "weekend": false
+      },
+      {
+       "d": 5,
+       "on": true,
+       "local": false,
+       "weekend": true
+      },
+      {
+       "d": 6,
+       "on": true,
+       "local": false,
+       "weekend": true
+      },
+      {
+       "d": 7,
+       "on": false,
+       "local": false,
+       "weekend": false
+      },
+      {
+       "d": 8,
+       "on": true,
+       "local": true,
+       "weekend": false
+      },
+      {
+       "d": 9,
+       "on": true,
+       "local": true,
+       "weekend": false
+      },
+      {
+       "d": 10,
+       "on": true,
+       "local": true,
+       "weekend": false
+      },
+      {
+       "d": 11,
+       "on": true,
+       "local": false,
+       "weekend": false
+      },
+      {
+       "d": 12,
+       "on": true,
+       "local": false,
+       "weekend": true
+      },
+      {
+       "d": 13,
+       "on": true,
+       "local": false,
+       "weekend": true
+      }
+     ],
+     "legend": [
+      "First 3 days: Bizkaia teams",
+      "Weekend: knockout stage and finals"
+     ]
+    },
+    {
+     "kind": "photo",
+     "image": {
+      "src": "/nueva/assets/img/photos/doc-finales.webp",
+      "alt": "A team lifts the AC CUP trophy at Lezama"
+     },
+     "kicker": "The finals",
+     "big": "Lezama",
+     "title": "Home of every final",
+     "text": "Both weeks, at Athletic Club’s training ground"
+    },
+    {
+     "kind": "pass",
+     "tag": "Invitation",
+     "pre": "5th Anniversary",
+     "big": "Party",
+     "rowLabel": "Date",
+     "rowValue": "Saturday 5 June",
+     "text": "Time to celebrate",
+     "stamp": "More details soon"
+    }
+   ]
+  },
+  {
+   "type": "format",
+   "kicker": "The format",
+   "title": "Six days<br/>of competition",
+   "lead": null,
+   "keys": [
+    {
+     "value": "4",
+     "label": "teams per group"
+    },
+    {
+     "value": "2×25'",
+     "label": "11-a-side"
+    },
+    {
+     "value": "2×20'",
+     "label": "7-a-side"
+    }
+   ],
+   "images": [
+    {
+     "src": "/nueva/assets/img/photos/lz-panoramica.webp",
+     "alt": ""
+    },
+    {
+     "src": "/nueva/assets/img/photos/lz-nino-balon.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "The week<br/>at a glance",
+   "backgrounds": [
+    "/nueva/assets/img/timeline/tl-lz-1.webp",
+    "/nueva/assets/img/timeline/tl-3.webp",
+    "/nueva/assets/img/timeline/tl-lz-3.webp",
+    "/nueva/assets/img/timeline/tl-lz-4.webp"
+   ],
+   "steps": [
+    {
+     "day": "Tue · Wed · Thu",
+     "title": "Kick-off",
+     "text": "The group stage starts with the local teams; the rest join over the following days.",
+     "icon": null
+    },
+    {
+     "day": "Friday",
+     "title": "Group stage",
+     "text": "A full day of group-stage matches at every venue.",
+     "icon": null
+    },
+    {
+     "day": "Saturday",
+     "title": "Groups + knockout stage",
+     "text": "The groups wrap up and the knockout stage begins. On Saturday 5, the 5th Anniversary party.",
+     "icon": null
+    },
+    {
+     "day": "Sunday",
+     "title": "Finals at Lezama",
+     "text": "Gold and silver brackets: every final is played at Lezama.",
+     "icon": "trofeo"
+    },
+    {
+     "day": "June 2027",
+     "title": "Live it with your team",
+     "text": null,
+     "icon": "v",
+     "cta": {
+      "label": "Book your team’s place",
+      "href": "/inscripcion/"
+     },
+     "dossier": true
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "id": "finales",
+   "center": true,
+   "background": "/nueva/assets/img/photos/lz-finales.webp",
+   "kicker": "The finals",
+   "title": "Every final, at Lezama",
+   "lead": "The tournament is decided at Athletic Club’s training ground. Gold and silver brackets, both weeks.",
+   "chips": [],
+   "showV": false
+  },
+  {
+   "type": "photo",
+   "id": null,
+   "center": false,
+   "background": "/nueva/assets/img/photos/lz-competicion.webp",
+   "kicker": "Second week",
+   "title": "A week of<br/>pure competition",
+   "lead": "An experience designed for the older age groups: the second week is played entirely at Lezama and nearby pitches.",
+   "chips": [],
+   "showV": false
+  },
+  {
+   "type": "visit",
+   "kicker": "For every participant",
+   "title": "Visit San Mamés<br/><span class=\"red\">and its museum</span>",
+   "lead": "During the tournament, <b>every participant and their coaching staff</b> visit La Catedral and the Athletic Club Museum. Dressing rooms, tunnel and walk-out onto the pitch included.*",
+   "family": {
+    "title": "Families too",
+    "text": "with the all-inclusive ticket"
+   },
+   "images": [
+    {
+     "src": "/nueva/assets/img/photos/smv-llegada.webp",
+     "alt": "An AC CUP team at the gates of San Mamés"
+    },
+    {
+     "src": "/nueva/assets/img/photos/smv-museo.webp",
+     "alt": "A player at the Athletic Club Museum"
+    },
+    {
+     "src": "/nueva/assets/img/photos/smv-grada.webp",
+     "alt": "Players stepping out into the San Mamés stands"
+    },
+    {
+     "src": "/nueva/assets/img/photos/smv-banquillo.webp",
+     "alt": "Players on the San Mamés bench"
+    },
+    {
+     "src": "/nueva/assets/img/photos/smv-familias.webp",
+     "alt": "Mother and daughter in the San Mamés stands"
+    }
+   ],
+   "note": "*Tour subject to change."
+  },
+  {
+   "type": "photo",
+   "id": "aniversario",
+   "center": false,
+   "background": "/nueva/assets/img/photos/aniv-equipo-sanmames.webp",
+   "kicker": "5th Anniversary · Saturday 5 June",
+   "title": "Time to<br/>celebrate",
+   "lead": "Five editions deserve a celebration to match. A special party for the tournament, the teams who play it and the families who fill it.",
+   "chips": [
+    "More details soon"
+   ],
+   "showV": true
+  },
+  {
+   "type": "app",
+   "kicker": "Official AC CUP app",
+   "title": "The whole tournament<br/>in your hand",
+   "lead": null,
+   "items": [
+    "Follow your team: schedules, results and standings",
+    "News and key information in real time",
+    "Get every photo from the tournament"
+   ],
+   "appStore": "https://apps.apple.com/es/app/ac-cup/id6449201905",
+   "googlePlay": "https://play.google.com/store/apps/details?id=com.teamtag.ac_cup",
+   "screens": [
+    {
+     "src": "/nueva/assets/img/app/app-resultados.webp",
+     "alt": "Knockout results in the AC CUP app"
+    },
+    {
+     "src": "/nueva/assets/img/app/app-equipo.webp",
+     "alt": "A team page in the AC CUP app"
+    }
+   ],
+   "background": "lz-panoramica"
+  },
+  {
+   "type": "video",
+   "kicker": "Official aftermovie",
+   "title": "Relive AC CUP 2026",
+   "lead": "Six days of competition, venues all over Bizkaia and Lezama as home. This is how a record-breaking edition felt.",
+   "youtubeId": "k3Wdx1eHono",
+   "poster": {
+    "src": "/nueva/assets/img/ui/poster-1920.webp",
+    "alt": "Aftermovie AC CUP 2026"
+   },
+   "cta": {
+    "label": "Live the next edition · Register",
+    "href": "/inscripcion/"
+   },
+   "dossier": true
+  }
+ ],
+ "julio": [
+  {
+   "type": "hero",
+   "anniversary": "5th Anniversary",
+   "dates": "2–4<br/>JULY 2027",
+   "subtitle": "Bilbao · Basque Country",
+   "claim": "Play at Athletic Club’s home. Experience the Basque Country.",
+   "badge": null,
+   "cta": {
+    "label": "Request your places",
+    "href": "#plazas"
+   },
+   "poster": "/nueva/assets/img/photos/lz-competicion.webp",
+   "video": null,
+   "youtubeId": null
+  },
+  {
+   "type": "stats",
+   "variant": "band",
+   "kicker": "AC CUP · 5th edition",
+   "title": "Athletic Club’s<br/><span class=\"red\">own tournament</span>",
+   "lead": "AC CUP is Athletic Club’s youth football tournament. In 2027 it celebrates its fifth edition with three dates: two weeks in June and <b>a weekend in July built for teams from abroad</b>, from 2 to 4 July, all at Lezama.",
+   "link": {
+    "label": "Looking for the June weeks? 1-6 and 8-13",
+    "href": "/"
+   },
+   "items": [
+    {
+     "value": "5",
+     "label": "Editions"
+    },
+    {
+     "value": "20,106",
+     "label": "Players"
+    },
+    {
+     "value": "1,422",
+     "label": "Teams"
+    },
+    {
+     "value": "+3,500",
+     "label": "Matches"
+    },
+    {
+     "value": "+78,000",
+     "label": "Spectators"
+    },
+    {
+     "value": "10",
+     "label": "Countries represented"
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "title": "This is<br/>AC CUP",
+   "kicker": null,
+   "aftermoviesLabel": null,
+   "aftermovies": [],
+   "images": [
+    {
+     "src": "/nueva/assets/img/photos/lz-vestuario-salida.webp",
+     "alt": "A team walks out of the dressing room at Lezama"
+    },
+    {
+     "src": "/nueva/assets/img/photos/lz-familias.webp",
+     "alt": "Families cheering with flags in the stand at Lezama"
+    },
+    {
+     "src": "/nueva/assets/img/photos/20240607_ACCUP_Lezama-34.webp",
+     "alt": "Players celebrating a goal at Lezama"
+    },
+    {
+     "src": "/nueva/assets/img/photos/lz-medallas.webp",
+     "alt": "AC CUP medals on the grass"
+    },
+    {
+     "src": "/nueva/assets/img/julio/momento-chaquetas.webp",
+     "alt": "Two players watch a match by the arch at Lezama"
+    },
+    {
+     "src": "/nueva/assets/img/photos/lz-equipos-camino.webp",
+     "alt": "Teams on their way to the pitches at Lezama"
+    },
+    {
+     "src": "/nueva/assets/img/photos/lz-finales.webp",
+     "alt": "A team celebrates with the trophy under the AC CUP arch"
+    },
+    {
+     "src": "/nueva/assets/img/photos/lz-nino-balon.webp",
+     "alt": "A player on the ball at Lezama"
+    },
+    {
+     "src": "/nueva/assets/img/photos/lz-arco-hinchable.webp",
+     "alt": "The AC CUP arch at Lezama"
+    }
+   ]
+  },
+  {
+   "type": "club",
+   "kicker": "The Club · Unique in the World",
+   "title": "Athletic Club.<br/><span class=\"muted\">Unique in<br/>the world.</span>",
+   "lead": "For three days you play at the home of a club like no other: the one that only fields its own. That is what Athletic Club calls being <i>Unique in the World</i>, and it is why competing at Lezama is something you cannot do anywhere else.",
+   "items": [
+    {
+     "title": "100% home-grown",
+     "text": "Only players from its own academy or trained in the Basque Country. Since 1911."
+    },
+    {
+     "title": "Lezama",
+     "text": "The home of Athletic Club’s academy. The pitches you will play on."
+    },
+    {
+     "title": "Never relegated",
+     "text": "One of only three clubs that have never left the top flight."
+    },
+    {
+     "title": "69.5%",
+     "text": "of minutes played by club-trained players: first in LaLiga in 2025/26."
+    }
+   ],
+   "image": {
+    "src": "/nueva/assets/img/photos/lz-panoramica.webp",
+    "alt": "The pitches at Lezama"
+   },
+   "player": "/nueva/assets/img/jugadores/laporte-trofeo-2027-sm.webp",
+   "seal": {
+    "src": "/nueva/assets/img/julio/uitw-blanco.webp",
+    "alt": "Athletic Club · Unique in the World"
+   }
+  },
+  {
+   "type": "tournament",
+   "kicker": "The tournament",
+   "title": "Three days<br/><span class=\"red\">of competition</span>",
+   "lead": "7-a-side and 11-a-side, from U9 to U16 and in mixed categories, with a format built for competition: guaranteed matches, a group stage and a final phase. Everything is played at <b>Lezama</b>.",
+   "keys": [
+    {
+     "value": "3+1",
+     "label": "Matches"
+    },
+    {
+     "value": "4",
+     "label": "Teams per group"
+    },
+    {
+     "value": "2×20'",
+     "label": "7-a-side"
+    },
+    {
+     "value": "2×25'",
+     "label": "11-a-side"
+    }
+   ],
+   "dates": [
+    {
+     "when": "2–4 July",
+     "who": "Benjamín · Alevín · Infantil · Cadete",
+     "groups": [
+      {
+       "title": "11-a-side",
+       "items": [
+        {
+         "age": "U16",
+         "name": "Cadete",
+         "years": "2011/2012",
+         "female": false
+        },
+        {
+         "age": "U14",
+         "name": "Infantil",
+         "years": "2013/2014",
+         "female": false
+        }
+       ]
+      },
+      {
+       "title": "7-a-side",
+       "items": [
+        {
+         "age": "U12",
+         "name": "Alevín",
+         "years": "2015/2016",
+         "female": false
+        },
+        {
+         "age": "U10",
+         "name": "Benjamín",
+         "years": "2017/2018",
+         "female": false
+        }
+       ]
+      }
+     ],
+     "cta": {
+      "label": "Request your places · 2–4 July",
+      "href": "#plazas"
+     },
+     "note": "<b>Mixed categories:</b> benjamín, alevín and infantil. Cadete is boys only."
+    }
+   ],
+   "dossierLabel": "Download the brochure"
+  },
+  {
+   "type": "structure",
+   "kicker": "The format",
+   "title": "How it works in July",
+   "cards": [
+    {
+     "kind": "ticket",
+     "tag": "Ticket · Teams",
+     "big": "3+1",
+     "title": "Matches + knockout stage",
+     "text": "Guaranteed minimum",
+     "stub": "Guaranteed matches",
+     "number": "Nº 1898"
+    },
+    {
+     "kind": "postal",
+     "image": {
+      "src": "/nueva/assets/img/photos/lz-panoramica.webp",
+      "alt": ""
+     },
+     "greet": "Greetings from",
+     "place": "Lezama",
+     "big": "100%",
+     "title": "Every match at Lezama",
+     "text": "No travelling between matches, at Athletic Club’s own facilities"
+    },
+    {
+     "kind": "calendar",
+     "month": "July",
+     "year": "2027",
+     "big": "3",
+     "title": "Tournament days",
+     "text": "Friday to Sunday",
+     "weekdays": [
+      "M",
+      "T",
+      "W",
+      "T",
+      "F",
+      "S",
+      "S"
+     ],
+     "days": [
+      null,
+      null,
+      null,
+      {
+       "d": 1,
+       "on": false,
+       "local": false,
+       "weekend": false
+      },
+      {
+       "d": 2,
+       "on": true,
+       "local": true,
+       "weekend": false
+      },
+      {
+       "d": 3,
+       "on": true,
+       "local": true,
+       "weekend": false
+      },
+      {
+       "d": 4,
+       "on": true,
+       "local": true,
+       "weekend": true
+      },
+      {
+       "d": 5,
+       "on": false,
+       "local": false,
+       "weekend": false
+      },
+      {
+       "d": 6,
+       "on": false,
+       "local": false,
+       "weekend": false
+      },
+      {
+       "d": 7,
+       "on": false,
+       "local": false,
+       "weekend": false
+      },
+      {
+       "d": 8,
+       "on": false,
+       "local": false,
+       "weekend": false
+      },
+      {
+       "d": 9,
+       "on": false,
+       "local": false,
+       "weekend": false
+      },
+      {
+       "d": 10,
+       "on": false,
+       "local": false,
+       "weekend": false
+      },
+      {
+       "d": 11,
+       "on": false,
+       "local": false,
+       "weekend": false
+      }
+     ],
+     "legend": [
+      "Friday 2 to Sunday 4 July",
+      "Sunday: finals, all over by 6 pm"
+     ]
+    },
+    {
+     "kind": "photo",
+     "image": {
+      "src": "/nueva/assets/img/photos/doc-finales.webp",
+      "alt": "A team lifts the AC CUP trophy at Lezama"
+     },
+     "kicker": "The finals",
+     "big": "Lezama",
+     "title": "Gold and Silver finals",
+     "text": "Sunday 4 July, at Athletic Club’s training ground"
+    },
+    {
+     "kind": "pass",
+     "tag": "Visitor pass",
+     "pre": "Visit to",
+     "big": "San Mamés",
+     "rowLabel": "For",
+     "rowValue": "Every player",
+     "text": "Dressing rooms, tunnel and museum",
+     "stamp": "Included in registration"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "The weekend,<br/>day by day",
+   "backgrounds": [
+    "/nueva/assets/img/timeline/tl-lz-1.webp",
+    "/nueva/assets/img/timeline/tl-lz-3.webp",
+    "/nueva/assets/img/timeline/tl-lz-4.webp"
+   ],
+   "steps": [
+    {
+     "day": "Friday 2 July",
+     "title": "Arrival and welcome pack",
+     "text": "First matchday.",
+     "icon": null
+    },
+    {
+     "day": "Saturday 3 July",
+     "title": "Full group stage",
+     "text": "Matches in the morning and the afternoon.",
+     "icon": null
+    },
+    {
+     "day": "Sunday 4 July",
+     "title": "Knockout rounds and finals",
+     "text": "Gold and Silver finals and awards ceremony. All over by 6 pm.",
+     "icon": "trofeo"
+    },
+    {
+     "day": "July 2027",
+     "title": "Live it with your team",
+     "text": null,
+     "icon": "v",
+     "cta": {
+      "label": "Request your places",
+      "href": "#plazas"
+     },
+     "dossier": true
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "id": "lezama",
+   "center": false,
+   "background": "/nueva/assets/img/photos/lz-panoramica.webp",
+   "kicker": "One single venue",
+   "title": "The whole tournament<br/>at Lezama",
+   "lead": "Athletic Club’s training ground. No travelling between matches, and Bilbao Airport just 13 minutes away.",
+   "chips": [
+    "3 natural grass pitches",
+    "2 hybrid pitches",
+    "3+1 artificial turf pitches"
+   ],
+   "showV": false
+  },
+  {
+   "type": "visit",
+   "kicker": "For every participant",
+   "title": "Visit San Mamés<br/><span class=\"red\">and its museum</span>",
+   "lead": "During the tournament, <b>every participant and their coaching staff</b> visit La Catedral and the Athletic Club Museum. Dressing rooms, tunnel and walk-out onto the pitch included.*",
+   "family": null,
+   "images": [
+    {
+     "src": "/nueva/assets/img/photos/smv-llegada.webp",
+     "alt": "An AC CUP team at the gates of San Mamés"
+    },
+    {
+     "src": "/nueva/assets/img/photos/smv-museo.webp",
+     "alt": "A player at the Athletic Club Museum"
+    },
+    {
+     "src": "/nueva/assets/img/photos/smv-grada.webp",
+     "alt": "Players stepping out into the San Mamés stands"
+    },
+    {
+     "src": "/nueva/assets/img/photos/smv-banquillo.webp",
+     "alt": "Players on the San Mamés bench"
+    },
+    {
+     "src": "/nueva/assets/img/photos/smv-familias.webp",
+     "alt": "Mother and daughter in the San Mamés stands"
+    }
+   ],
+   "note": "*Tour subject to change."
+  },
+  {
+   "type": "distances",
+   "kicker": "Experience the Basque Country",
+   "title": "Early<br/><span class=\"red\">July</span>",
+   "lead": "The best week of the year to discover the Basque Country: Bilbao, the coast and the food, just minutes from Lezama. The tournament runs from Friday to Sunday, and from 6 pm on Sunday your time is your own.",
+   "image": {
+    "src": "/nueva/assets/img/julio/gaztelugatxe.webp",
+    "alt": "San Juan de Gaztelugatxe, on the Bizkaia coast"
+   },
+   "label": "From Lezama by car",
+   "items": [
+    {
+     "value": "13",
+     "unit": "min",
+     "title": "Airport",
+     "text": "Bilbao"
+    },
+    {
+     "value": "17",
+     "unit": "min",
+     "title": "Bilbao",
+     "text": "and the Guggenheim"
+    },
+    {
+     "value": "25",
+     "unit": "min",
+     "title": "Beaches",
+     "text": "of Bizkaia"
+    },
+    {
+     "value": "40",
+     "unit": "min",
+     "title": "Gaztelugatxe",
+     "text": "and Urdaibai"
+    },
+    {
+     "value": "1h15",
+     "unit": null,
+     "title": "San Sebastián",
+     "text": "and the Gipuzkoa coast"
+    }
+   ]
+  },
+  {
+   "type": "app",
+   "kicker": "Official AC CUP app",
+   "title": "The whole tournament<br/>in your hand",
+   "lead": null,
+   "items": [
+    "Follow your team: schedules, results and standings",
+    "Tournament news and updates in real time",
+    "Get every photo from the tournament"
+   ],
+   "appStore": "https://apps.apple.com/es/app/ac-cup/id6449201905",
+   "googlePlay": "https://play.google.com/store/apps/details?id=com.teamtag.ac_cup",
+   "screens": [
+    {
+     "src": "/nueva/assets/img/app/app-resultados.webp",
+     "alt": "Knockout results in the AC CUP app"
+    },
+    {
+     "src": "/nueva/assets/img/app/app-equipo.webp",
+     "alt": "A team page in the AC CUP app"
+    }
+   ],
+   "background": "lz-panoramica"
+  },
+  {
+   "type": "quoteRequest",
+   "kicker": "Registration",
+   "title": "Request<br/><span class=\"red\">your places</span>",
+   "lead": "Tell us the category, number of teams and accommodation level, and we’ll send you a fixed price per player.",
+   "steps": [
+    {
+     "title": "Get in touch",
+     "text": "With this form or at info@accup.eus. We’ll reply with a fixed price per player."
+    },
+    {
+     "title": "We hold your places",
+     "text": "A deposit secures your club’s places until the date we agree."
+    },
+    {
+     "title": "Squad list",
+     "text": "Before the deadline, send us the names for the insurance."
+    }
+   ],
+   "pills": [
+    "First come, first served"
+   ]
+  },
+  {
+   "type": "faq",
+   "kicker": "Frequently asked questions",
+   "title": "Before you travel",
+   "lead": null,
+   "items": [
+    {
+     "question": "Who can play?",
+     "answer": "<b>7-a-side</b> teams (benjamín and alevín) and <b>11-a-side</b> teams (infantil and cadete). Each category covers two birth years: benjamín 2017 and 2018, alevín 2015 and 2016, infantil 2013 and 2014, cadete 2011 and 2012.<br/> · <b>Benjamín, alevín and infantil are mixed categories</b>; cadete is boys only.<br/> · <b>Born on or after 1 January</b> of the year shown; teams can be completed with younger players.<br/> · <b>Proof of age:</b> ID card, passport or federation licence, with random squad checks.<br/> Places are allocated on a first come, first served basis."
+    },
+    {
+     "question": "How do we get to Lezama?",
+     "answer": "By air, to <b>Bilbao Airport</b>, 13 minutes from Lezama. Transfers can be arranged on request."
+    },
+    {
+     "question": "What does registration include?",
+     "answer": "3+1 guaranteed matches, all at Lezama, with referees; the <b>San Mamés stadium and museum tour</b>; the welcome pack (gym sack, cap, water bottle and medal); accident insurance and on-site medical care, and the tournament app. Accommodation is separate, in full-board packages by accommodation level."
+    },
+    {
+     "question": "Can families come too?",
+     "answer": "Yes. Teams usually travel with a group of family and supporters, and we’re happy to help: <b>ask us about accommodation options for families and companions</b> and we’ll tell you what’s available on your dates. You can ask for the <b>family package</b> in your request, always subject to conditions and availability. Rates and transfers on request."
+    },
+    {
+     "question": "When does the tournament finish?",
+     "answer": "On <b>Sunday 4 July at 6 pm</b>, awards ceremony included."
+    },
+    {
+     "question": "How much does it cost?",
+     "answer": "The dossier shows the registration fee and the packages with accommodation. Once we have your request we’ll send you a <b>fixed price per player</b>, with no commitment until you pay the deposit."
+    }
+   ],
+   "cta": {
+    "label": "Request your places",
+    "href": "#plazas"
+   },
+   "dossier": true
+  }
+ ]
+}

@@ -1,0 +1,916 @@
+{
+ "edition": 2027,
+ "productSlug": "inscripcion-ac-cup-2027",
+ "weeks": [
+  {
+   "id": "1",
+   "start": "2027-06-01",
+   "end": "2027-06-06",
+   "arrivalDays": [
+    {
+     "id": "2027-06-01",
+     "labels": {
+      "es": "1 de junio (martes)",
+      "en": "1 June (Tuesday)"
+     }
+    },
+    {
+     "id": "2027-06-02",
+     "labels": {
+      "es": "2 de junio (miércoles)",
+      "en": "2 June (Wednesday)"
+     }
+    },
+    {
+     "id": "2027-06-03",
+     "labels": {
+      "es": "3 de junio (jueves)",
+      "en": "3 June (Thursday)"
+     }
+    },
+    {
+     "id": "2027-06-04",
+     "labels": {
+      "es": "4 de junio (viernes)",
+      "en": "4 June (Friday)"
+     }
+    },
+    {
+     "id": "2027-06-05",
+     "labels": {
+      "es": "5 de junio (sábado por la mañana)",
+      "en": "5 June (Saturday morning)"
+     }
+    }
+   ],
+   "categories": [
+    {
+     "id": "infantil-u14",
+     "birthYears": "2013",
+     "names": {
+      "es": "Infantil U14",
+      "en": "U14"
+     }
+    },
+    {
+     "id": "infantil-u13",
+     "birthYears": "2014",
+     "names": {
+      "es": "Infantil U13",
+      "en": "U13"
+     }
+    },
+    {
+     "id": "infantil-femenino",
+     "birthYears": "2013/2014",
+     "names": {
+      "es": "Infantil Femenino",
+      "en": "Girls · Infantil"
+     }
+    },
+    {
+     "id": "alevin-u12",
+     "birthYears": "2015",
+     "names": {
+      "es": "Alevín U12",
+      "en": "U12"
+     }
+    },
+    {
+     "id": "alevin-u11",
+     "birthYears": "2016",
+     "names": {
+      "es": "Alevín U11",
+      "en": "U11"
+     }
+    },
+    {
+     "id": "alevin-femenino",
+     "birthYears": "2015/2016",
+     "names": {
+      "es": "Alevín Femenino",
+      "en": "Girls · Alevín"
+     }
+    },
+    {
+     "id": "benjamin-u10",
+     "birthYears": "2017",
+     "names": {
+      "es": "Benjamín U10",
+      "en": "U10"
+     }
+    },
+    {
+     "id": "benjamin-u9",
+     "birthYears": "2018",
+     "names": {
+      "es": "Benjamín U9",
+      "en": "U9"
+     }
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "start": "2027-06-08",
+   "end": "2027-06-13",
+   "arrivalDays": [
+    {
+     "id": "2027-06-08",
+     "labels": {
+      "es": "8 de junio (martes)",
+      "en": "8 June (Tuesday)"
+     }
+    },
+    {
+     "id": "2027-06-09",
+     "labels": {
+      "es": "9 de junio (miércoles)",
+      "en": "9 June (Wednesday)"
+     }
+    },
+    {
+     "id": "2027-06-10",
+     "labels": {
+      "es": "10 de junio (jueves)",
+      "en": "10 June (Thursday)"
+     }
+    },
+    {
+     "id": "2027-06-11",
+     "labels": {
+      "es": "11 de junio (viernes)",
+      "en": "11 June (Friday)"
+     }
+    },
+    {
+     "id": "2027-06-12",
+     "labels": {
+      "es": "12 de junio (sábado por la mañana)",
+      "en": "12 June (Saturday morning)"
+     }
+    }
+   ],
+   "categories": [
+    {
+     "id": "juvenil-u19",
+     "birthYears": "2008/2009/2010",
+     "names": {
+      "es": "Juvenil U19",
+      "en": "U19"
+     }
+    },
+    {
+     "id": "cadete-u16",
+     "birthYears": "2011",
+     "names": {
+      "es": "Cadete U16",
+      "en": "U16"
+     }
+    },
+    {
+     "id": "cadete-u15",
+     "birthYears": "2012",
+     "names": {
+      "es": "Cadete U15",
+      "en": "U15"
+     }
+    },
+    {
+     "id": "cadete-femenino",
+     "birthYears": "2011/2012",
+     "names": {
+      "es": "Cadete Femenino",
+      "en": "Girls · Cadete"
+     }
+    }
+   ]
+  }
+ ],
+ "clubs": [
+  {
+   "id": "C001",
+   "name": "COLEGIO VIZCAYA C.D."
+  },
+  {
+   "id": "C002",
+   "name": "LAURO IK. C.F."
+  },
+  {
+   "id": "C003",
+   "name": "LAUAXETA IK. A.D."
+  },
+  {
+   "id": "C004",
+   "name": "ABETXUKO ADC"
+  },
+  {
+   "id": "C005",
+   "name": "ETORKIZUNA AIALAKO F.T."
+  },
+  {
+   "id": "C006",
+   "name": "OYONESA, S.D."
+  },
+  {
+   "id": "C007",
+   "name": "ETXEBARRI S.D."
+  },
+  {
+   "id": "C008",
+   "name": "DUNBOA EGUZKI C.D."
+  },
+  {
+   "id": "C009",
+   "name": "TXANTREA UDC KKE"
+  },
+  {
+   "id": "C010",
+   "name": "PAMPLONA C.D."
+  },
+  {
+   "id": "C011",
+   "name": "GERNIKA C. S.D."
+  },
+  {
+   "id": "C012",
+   "name": "PADURA C.D."
+  },
+  {
+   "id": "C013",
+   "name": "UNION SPORT SAN VICENTE"
+  },
+  {
+   "id": "C014",
+   "name": "UGERAGA S.D."
+  },
+  {
+   "id": "C015",
+   "name": "ASKARTZA-CLARET C.F."
+  },
+  {
+   "id": "C016",
+   "name": "GALDAKAO C.D."
+  },
+  {
+   "id": "C017",
+   "name": "LOYOLA INDAUCHU CLUB"
+  },
+  {
+   "id": "C018",
+   "name": "ROMO F.C."
+  },
+  {
+   "id": "C019",
+   "name": "IURRETAKO K.T."
+  },
+  {
+   "id": "C020",
+   "name": "SANTURTZI C.D."
+  },
+  {
+   "id": "C021",
+   "name": "ZALLA U.C."
+  },
+  {
+   "id": "C022",
+   "name": "ITURRIGORRI S.D."
+  },
+  {
+   "id": "C023",
+   "name": "GERNIKA SPORTING"
+  },
+  {
+   "id": "C024",
+   "name": "BASCONIA C.D."
+  },
+  {
+   "id": "C025",
+   "name": "ABANTO C."
+  },
+  {
+   "id": "C026",
+   "name": "BASAURI-B.E.A. C.D."
+  },
+  {
+   "id": "C027",
+   "name": "INDARTSU C."
+  },
+  {
+   "id": "C028",
+   "name": "ETORKIZUN F.T."
+  },
+  {
+   "id": "C029",
+   "name": "ERANDIO S. D. C."
+  },
+  {
+   "id": "C030",
+   "name": "RETUERTO SPORT S.D."
+  },
+  {
+   "id": "C031",
+   "name": "LUMO K.E.A.D."
+  },
+  {
+   "id": "C032",
+   "name": "PLENTZIA S.D."
+  },
+  {
+   "id": "C033",
+   "name": "GETXO C.D."
+  },
+  {
+   "id": "C034",
+   "name": "LEIOA S.D."
+  },
+  {
+   "id": "C035",
+   "name": "SANTUTXU F.C."
+  },
+  {
+   "id": "C036",
+   "name": "PORTUGALETE C."
+  },
+  {
+   "id": "C037",
+   "name": "PEÑA ATHLETIC SANTURTZI C.F."
+  },
+  {
+   "id": "C038",
+   "name": "TRAPAGARAN C.F."
+  },
+  {
+   "id": "C039",
+   "name": "ASTRABUDUAKO F.T."
+  },
+  {
+   "id": "C040",
+   "name": "BIZKERRE C."
+  },
+  {
+   "id": "C041",
+   "name": "PEÑA C.D."
+  },
+  {
+   "id": "C042",
+   "name": "ARENAS C."
+  },
+  {
+   "id": "C043",
+   "name": "ARANGUREN C.AT."
+  },
+  {
+   "id": "C044",
+   "name": "ELORRIO C.D."
+  },
+  {
+   "id": "C045",
+   "name": "BALMASEDA F.C."
+  },
+  {
+   "id": "C046",
+   "name": "ARTIBAI F.T."
+  },
+  {
+   "id": "C047",
+   "name": "ESCOLAPIOS A.D."
+  },
+  {
+   "id": "C048",
+   "name": "SOMORROSTRO J.D."
+  },
+  {
+   "id": "C049",
+   "name": "ABADIÑO K.E."
+  },
+  {
+   "id": "C050",
+   "name": "INDAUTXU S.D."
+  },
+  {
+   "id": "C051",
+   "name": "UGAO C.D."
+  },
+  {
+   "id": "C052",
+   "name": "SODUPE U.C."
+  },
+  {
+   "id": "C053",
+   "name": "DINAMO SAN JUAN C.F."
+  },
+  {
+   "id": "C054",
+   "name": "SAN ANTONIO C.D."
+  },
+  {
+   "id": "C055",
+   "name": "SOPUERTA SPORT C."
+  },
+  {
+   "id": "C056",
+   "name": "NEGURI S.D."
+  },
+  {
+   "id": "C057",
+   "name": "DEUSTO S.D."
+  },
+  {
+   "id": "C058",
+   "name": "EZKURDI K.T."
+  },
+  {
+   "id": "C059",
+   "name": "BASURTO S.D."
+  },
+  {
+   "id": "C060",
+   "name": "ATXULAUR K.E."
+  },
+  {
+   "id": "C061",
+   "name": "BERRIOTXOA NESKAK A.D. (FEM.)"
+  },
+  {
+   "id": "C062",
+   "name": "URDULIZ F.T."
+  },
+  {
+   "id": "C063",
+   "name": "SESTAO RIVER C."
+  },
+  {
+   "id": "C064",
+   "name": "MONTEFUERTE C.D."
+  },
+  {
+   "id": "C065",
+   "name": "SALESIANOS C.D."
+  },
+  {
+   "id": "C066",
+   "name": "KARABIGANE"
+  },
+  {
+   "id": "C067",
+   "name": "LARRAMENDI C.D."
+  },
+  {
+   "id": "C068",
+   "name": "URRETXINDORRA IK. A.D."
+  },
+  {
+   "id": "C069",
+   "name": "BARRIKA F.E."
+  },
+  {
+   "id": "C070",
+   "name": "ARRONTEGI AFK F.K."
+  },
+  {
+   "id": "C071",
+   "name": "GAZTELUETA C.F."
+  },
+  {
+   "id": "C072",
+   "name": "BETOLATZA C.D.F."
+  },
+  {
+   "id": "C073",
+   "name": "PAULDARRAK F.K.T."
+  },
+  {
+   "id": "C074",
+   "name": "ERANDIOKO BETIKO NESKAK F.K.E."
+  },
+  {
+   "id": "C075",
+   "name": "BASKAURI F.E.A.D."
+  },
+  {
+   "id": "C076",
+   "name": "ASTI-LEKU C."
+  },
+  {
+   "id": "C077",
+   "name": "INDARRA C.D."
+  },
+  {
+   "id": "C078",
+   "name": "IKHOBA K.K."
+  },
+  {
+   "id": "C079",
+   "name": "GERTASPORT K.K."
+  },
+  {
+   "id": "C080",
+   "name": "SAN NIkOLAS IK. K.T."
+  },
+  {
+   "id": "C081",
+   "name": "BASAURIKO KIMUAK"
+  },
+  {
+   "id": "C082",
+   "name": "IBAIONDO NERBIOI ERREKA F.K."
+  },
+  {
+   "id": "C083",
+   "name": "URDANETA C.D."
+  },
+  {
+   "id": "C084",
+   "name": "DOSA-SALESIANOS S.C.D."
+  },
+  {
+   "id": "C085",
+   "name": "ARBONA F.C."
+  },
+  {
+   "id": "C086",
+   "name": "ACERO CLUB"
+  },
+  {
+   "id": "C087",
+   "name": "ALIPENDI CD"
+  },
+  {
+   "id": "C088",
+   "name": "ALTZARRATE LAUDIO K.E. (FEM.)"
+  },
+  {
+   "id": "C089",
+   "name": "AMOREBIETA S.D."
+  },
+  {
+   "id": "C090",
+   "name": "AMURRIO CLUB"
+  },
+  {
+   "id": "C091",
+   "name": "ANTIGUOKO K.E."
+  },
+  {
+   "id": "C092",
+   "name": "APURTUARTE C."
+  },
+  {
+   "id": "C093",
+   "name": "ARBUYO S.D."
+  },
+  {
+   "id": "C094",
+   "name": "ARDANAVY F.C."
+  },
+  {
+   "id": "C095",
+   "name": "ARIZ S.D."
+  },
+  {
+   "id": "C096",
+   "name": "ARRATIA C.D."
+  },
+  {
+   "id": "C097",
+   "name": "ARTXANDAKO MERTXETARRAK K.T."
+  },
+  {
+   "id": "C098",
+   "name": "AS BIDACHE F.C."
+  },
+  {
+   "id": "C099",
+   "name": "ASDEFOR"
+  },
+  {
+   "id": "C100",
+   "name": "AURRERA K.E."
+  },
+  {
+   "id": "C101",
+   "name": "BAKIO K.T."
+  },
+  {
+   "id": "C102",
+   "name": "BEGOÑA S.D."
+  },
+  {
+   "id": "C103",
+   "name": "BEGOÑAKO ARTEAGABE C.D."
+  },
+  {
+   "id": "C104",
+   "name": "BERANGO F.T."
+  },
+  {
+   "id": "C105",
+   "name": "BERMEO F.T."
+  },
+  {
+   "id": "C106",
+   "name": "BERRIATUKO F.T."
+  },
+  {
+   "id": "C107",
+   "name": "BERRIZ C.D."
+  },
+  {
+   "id": "C108",
+   "name": "BIAK BAT K.K. (FEM)"
+  },
+  {
+   "id": "C109",
+   "name": "BIARRITZ J.A."
+  },
+  {
+   "id": "C110",
+   "name": "BILBAO ARTIZARRAK F.K."
+  },
+  {
+   "id": "C111",
+   "name": "BIZKENESKAK F.T."
+  },
+  {
+   "id": "C112",
+   "name": "BUSTURIA UR-ZELAI F.K."
+  },
+  {
+   "id": "C113",
+   "name": "CIRBONERO, CLUB ATLETICO"
+  },
+  {
+   "id": "C114",
+   "name": "CROISES DE BAYONNE"
+  },
+  {
+   "id": "C115",
+   "name": "CULTURAL DPVA. DURANGO S."
+  },
+  {
+   "id": "C116",
+   "name": "DANOK BAT C."
+  },
+  {
+   "id": "C117",
+   "name": "DERIO C.D."
+  },
+  {
+   "id": "C118",
+   "name": "DURANGOKO SAPUHERRIAK C.F."
+  },
+  {
+   "id": "C119",
+   "name": "ELAN BOUCALAIS"
+  },
+  {
+   "id": "C120",
+   "name": "ELORRIETA C.D."
+  },
+  {
+   "id": "C121",
+   "name": "ENKARTERRI NESKAK F.K.E."
+  },
+  {
+   "id": "C122",
+   "name": "ERMUA C.D."
+  },
+  {
+   "id": "C123",
+   "name": "FALCESINO C.D."
+  },
+  {
+   "id": "C124",
+   "name": "FRUIZ K.T."
+  },
+  {
+   "id": "C125",
+   "name": "GALEA C.D."
+  },
+  {
+   "id": "C126",
+   "name": "GALLARTA C.D."
+  },
+  {
+   "id": "C127",
+   "name": "GARAZI F.C."
+  },
+  {
+   "id": "C128",
+   "name": "GAZTEAK C.F."
+  },
+  {
+   "id": "C129",
+   "name": "GAZTELUZARRA C.D."
+  },
+  {
+   "id": "C130",
+   "name": "GORDEXOLA C.D."
+  },
+  {
+   "id": "C131",
+   "name": "GORLIZ S.D."
+  },
+  {
+   "id": "C132",
+   "name": "GURUTZETA K.F.T."
+  },
+  {
+   "id": "C133",
+   "name": "HIRIBURUKO AINHARA F.C."
+  },
+  {
+   "id": "C134",
+   "name": "IBARREKO C.D.F."
+  },
+  {
+   "id": "C135",
+   "name": "IBARSUSI C.D."
+  },
+  {
+   "id": "C136",
+   "name": "IKAS TXIKI K.E.A.D."
+  },
+  {
+   "id": "C137",
+   "name": "ITUGARPE C.D."
+  },
+  {
+   "id": "C138",
+   "name": "ITURGITXI F.C."
+  },
+  {
+   "id": "C139",
+   "name": "JESUITAS C.F."
+  },
+  {
+   "id": "C140",
+   "name": "KANBOKO IZARRA"
+  },
+  {
+   "id": "C141",
+   "name": "KARRANTZA C.DE DEPORTES"
+  },
+  {
+   "id": "C142",
+   "name": "KASKAGORRI AMURRIOKO F.T."
+  },
+  {
+   "id": "C143",
+   "name": "LA ARBOLEDA C.D."
+  },
+  {
+   "id": "C144",
+   "name": "LA MERCED U.D."
+  },
+  {
+   "id": "C145",
+   "name": "LA SALLE C.D."
+  },
+  {
+   "id": "C146",
+   "name": "LAUDIO F. SAN ROKEZAR C.D."
+  },
+  {
+   "id": "C147",
+   "name": "LEIOAKO EMAKUMEAK FKE"
+  },
+  {
+   "id": "C148",
+   "name": "LEKEITIO F.T."
+  },
+  {
+   "id": "C149",
+   "name": "LEMOA HARROBI F.K."
+  },
+  {
+   "id": "C150",
+   "name": "LOIU C.D."
+  },
+  {
+   "id": "C151",
+   "name": "MAULEONAIS S.A."
+  },
+  {
+   "id": "C152",
+   "name": "MENES C.D."
+  },
+  {
+   "id": "C153",
+   "name": "MORAZA S.D."
+  },
+  {
+   "id": "C154",
+   "name": "MULIER FCN"
+  },
+  {
+   "id": "C155",
+   "name": "MUNGIA C.D."
+  },
+  {
+   "id": "C156",
+   "name": "OBERENA, C.D."
+  },
+  {
+   "id": "C157",
+   "name": "ORDUÑA C. D."
+  },
+  {
+   "id": "C158",
+   "name": "ORTUELLA C.D."
+  },
+  {
+   "id": "C159",
+   "name": "ORTUELLAKO JENDEA"
+  },
+  {
+   "id": "C160",
+   "name": "OTXARKOAGA C.D."
+  },
+  {
+   "id": "C161",
+   "name": "PEÑA GALDAMES ATHLETIC, A.D.A."
+  },
+  {
+   "id": "C162",
+   "name": "SAINT PEE U.C."
+  },
+  {
+   "id": "C163",
+   "name": "SAN IGNACIO S.D."
+  },
+  {
+   "id": "C164",
+   "name": "SAN MIGUEL U.D."
+  },
+  {
+   "id": "C165",
+   "name": "SAN PEDRO S.D."
+  },
+  {
+   "id": "C166",
+   "name": "SOLOKOETXE C.D."
+  },
+  {
+   "id": "C167",
+   "name": "SONDIKA C.D."
+  },
+  {
+   "id": "C168",
+   "name": "SPORTING DE LUTXANA"
+  },
+  {
+   "id": "C169",
+   "name": "TUDELANO, C.D."
+  },
+  {
+   "id": "C170",
+   "name": "TXURDINAGA C.D."
+  },
+  {
+   "id": "C171",
+   "name": "UMORE ONA S.D."
+  },
+  {
+   "id": "C172",
+   "name": "URITARRA K.T."
+  },
+  {
+   "id": "C173",
+   "name": "VULCANO C.D."
+  },
+  {
+   "id": "C174",
+   "name": "ZALDUA C.D."
+  },
+  {
+   "id": "C175",
+   "name": "ZAMUDIO S.D."
+  },
+  {
+   "id": "C176",
+   "name": "ZAZPI LANDA K.T."
+  },
+  {
+   "id": "C177",
+   "name": "ZORROZA F.C."
+  },
+  {
+   "id": "C178",
+   "name": "ZUAZO C.F."
+  }
+ ],
+ "tariffs": {
+  "convenido": [
+   70,
+   89,
+   99
+  ],
+  "general": [
+   85,
+   99,
+   109
+  ]
+ }
+}

@@ -1,0 +1,549 @@
+{
+ "site": {
+  "title": "AC CUP 2027 · 5th Anniversary",
+  "description": "AC CUP 2027 · 1–13 June in Bizkaia. A unique tournament tailored to you, with every final at Lezama.",
+  "julyTitle": "AC CUP 2027 · 2-4 July · Lezama, Bilbao",
+  "julyDescription": "AC CUP 2027 · 2 to 4 July at Lezama, Athletic Club’s training ground. Three days of 7-a-side and 11-a-side competition from U9 to U16, mixed up to U14."
+ },
+ "nav": {
+  "june": [
+   {
+    "label": "June",
+    "sub": "1-6 and 8-13 · U9 to U19",
+    "href": "/"
+   },
+   {
+    "label": "July",
+    "sub": "2-4 · U9 to U16",
+    "href": "/julio/"
+   },
+   {
+    "label": "Numbers",
+    "sub": "AC CUP in numbers",
+    "href": "#scrub"
+   },
+   {
+    "label": "The tournament",
+    "sub": "Dates and categories",
+    "href": "#torneo"
+   },
+   {
+    "label": "How it works",
+    "sub": "Matches, days and finals",
+    "href": "#estructura"
+   },
+   {
+    "label": "Format",
+    "sub": "Six days of competition",
+    "href": "#formato"
+   },
+   {
+    "label": "The week",
+    "sub": "Day by day",
+    "href": "#semana"
+   },
+   {
+    "label": "Finals",
+    "sub": "All at Lezama",
+    "href": "#finales"
+   },
+   {
+    "label": "App",
+    "sub": "The whole tournament in your hand",
+    "href": "#app"
+   }
+  ],
+  "july": [
+   {
+    "label": "June",
+    "sub": "1-6 and 8-13 · U9 to U19",
+    "href": "/"
+   },
+   {
+    "label": "July",
+    "sub": "2-4 · U9 to U16",
+    "href": "/julio/"
+   },
+   {
+    "label": "The Club",
+    "sub": "Unique in the World",
+    "href": "#club"
+   },
+   {
+    "label": "The tournament",
+    "sub": "Categories",
+    "href": "#torneo"
+   },
+   {
+    "label": "How it works",
+    "sub": "Matches and finals",
+    "href": "#estructura"
+   },
+   {
+    "label": "The weekend",
+    "sub": "Friday to Sunday",
+    "href": "#finde"
+   },
+   {
+    "label": "Basque Country",
+    "sub": "Minutes from Lezama",
+    "href": "#euskadi"
+   }
+  ],
+  "cta": "Register now",
+  "julyCta": "Request your places",
+  "dossier": "Download the brochure",
+  "open": "Open menu",
+  "langLabel": "Idioma · Hizkuntza · Language · Langue"
+ },
+ "footer": {
+  "kicker": "Contact",
+  "title": "Let’s talk",
+  "lead": "Questions about the tournament, or want to register your club? Call or write to us and we’ll reply within 24 hours.",
+  "phones": [
+   {
+    "who": "Clubs in Bizkaia",
+    "tel": "tel:+34646797698"
+   },
+   {
+    "who": "Clubs outside Bizkaia",
+    "tel": "tel:+34607254671"
+   }
+  ],
+  "hoursLabel": "Opening hours",
+  "hours": "Monday to Friday · 10:00–13:00 and 17:00–19:00 (CET)",
+  "email": "info@accup.eus",
+  "about": "AC CUP 2027 · 5th Anniversary 1–13 June in Bizkaia. Every final at Lezama.",
+  "follow": "Follow us",
+  "colTitle": "The tournament",
+  "cols": [
+   {
+    "label": "Dates and categories",
+    "href": "#torneo"
+   },
+   {
+    "label": "How it works",
+    "href": "#estructura"
+   },
+   {
+    "label": "Format",
+    "href": "#formato"
+   },
+   {
+    "label": "The week",
+    "href": "#semana"
+   },
+   {
+    "label": "Finals at Lezama",
+    "href": "#finales"
+   },
+   {
+    "label": "The app",
+    "href": "#app"
+   },
+   {
+    "label": "Download the brochure",
+    "href": "#dossier"
+   }
+  ],
+  "legal": [
+   {
+    "label": "Legal notice",
+    "href": "/aviso-legal/"
+   },
+   {
+    "label": "Privacy policy",
+    "href": "/politica-de-privacidad/"
+   },
+   {
+    "label": "Data protection",
+    "href": "/proteccion-de-datos/"
+   },
+   {
+    "label": "Cookies",
+    "href": "/politica-de-cookies/"
+   }
+  ],
+  "up": "Back to top"
+ },
+ "contactForm": {
+  "title": "Write to us",
+  "sub": "Leave us a message and we’ll get back to you as soon as we can.",
+  "name": "Full name",
+  "email": "Email",
+  "phone": "Phone",
+  "message": "Your message",
+  "privacy": "I have read and accept the privacy policy.",
+  "news": "I’d like to receive news about AC CUP and future editions.",
+  "send": "Send message",
+  "error": "We couldn’t send it. Please call us or write to info@accup.eus.",
+  "legal": "Data controller: Dimension Football Factory SL. Purpose: to answer your enquiry. Data will not be shared with third parties unless required by law. You can exercise your rights at info@accup.eus. More information.",
+  "okTitle": "Message sent!",
+  "okText": "Thanks for writing. We’ll reply within 24 hours.",
+  "again": "Send another message"
+ },
+ "contactModal": {
+  "title": "Got a question?",
+  "lead": "Call us or fill in the form: we’ll reply within 24 hours.",
+  "formTitle": "Write to us",
+  "required": "Fields marked * are required.",
+  "firstName": "First name",
+  "lastName": "Last name",
+  "club": "Club name",
+  "message": "How can we help?",
+  "send": "Send enquiry",
+  "legal": "Data controller: Dimension Football Factory SL. Purpose: to answer your enquiry and, if you tick the box, send you AC CUP news. Data will not be shared with third parties unless required by law. You can exercise your rights of access, rectification and erasure at info@accup.eus. More information.",
+  "okTitle": "Enquiry sent!",
+  "ok": "Thank you. We’ll reply within 24 hours.",
+  "close": "Close"
+ },
+ "fab": {
+  "title": "Let’s talk",
+  "sub": "Get in touch"
+ },
+ "dossier": {
+  "kicker": "Brochure · AC CUP 2027",
+  "title": "The whole tournament in one document",
+  "items": [
+   "Dates and categories for both weeks",
+   "Format, venues and finals at Lezama",
+   "Visit to San Mamés and its museum",
+   "Packages, prices and tickets"
+  ],
+  "question": "Club or family?",
+  "sub": "Choose an option and download the brochure straight away.",
+  "profiles": [
+   {
+    "title": "Club",
+    "text": "I’m interested in the tournament"
+   },
+   {
+    "title": "Family",
+    "text": "I want to find out about the tournament"
+   }
+  ],
+  "send": "Download the brochure",
+  "error": "We couldn’t register your details. Please try again or write to info@accup.eus.",
+  "okText": "The AC CUP 2027 brochure, ready to download.",
+  "pdf": "Download the PDF 7 MB",
+  "also": "",
+  "register": "Register your team",
+  "postcode": "Postcode",
+  "files": {
+   "Castellano": "https://cup.acfootballexperiences.eus/dossiers/2027/AC-CUP-2027-Dossier-ES.pdf",
+   "Euskara": "https://cup.acfootballexperiences.eus/dossiers/2027/AC-CUP-2027-Dossier-EU.pdf",
+   "English": "https://cup.acfootballexperiences.eus/dossiers/2027/AC-CUP-2027-Dossier-EN.pdf",
+   "Français": "https://cup.acfootballexperiences.eus/dossiers/2027/AC-CUP-2027-Dossier-FR.pdf"
+  },
+  "pages": [
+   "/nueva/assets/img/dossier/p15-en.webp",
+   "/nueva/assets/img/dossier/p03-en.webp",
+   "/nueva/assets/img/dossier/portada-en.webp"
+  ]
+ },
+ "registration": {
+  "page_title": "Registration · AC CUP 2027",
+  "e_catalog": "The registration catalogue could not be loaded. Please try again later.",
+  "e_retry": "Registration failed. Please try again.",
+  "e_players_team": "Between 1 and 40 players per team",
+  "e_staff": "Maximum 3 coaching staff per team",
+  "e_cat": "A valid category for the selected week",
+  "e_cat_duplicate": "Duplicate category",
+  "e_cat_week": "At least one category per selected week",
+  "e_packs_players": "The number of packs must match the number of players",
+  "pais": "Country",
+  "codigo_postal": "Postal code",
+  "postal_hint": "Spain: 5 digits. Other countries: 3 to 10 letters, numbers or spaces.",
+  "e_postal": "Enter a country and a valid postal code.",
+  "e_actualizacion": "We are updating registrations. Please try again in a few minutes.",
+  "h1": "Registration",
+  "sello": "1–6 · 8–13 June",
+  "h1sub": "Fill in your club details to take part in the tournament.",
+  "s1": "1 · Week of participation",
+  "s1sub": "Choose when your club will compete. The corresponding categories and prices will be shown depending on the week.",
+  "w1": "First week",
+  "w1d": "1–6 June · U9–U14 (Benjamín, Alevín, Infantil)",
+  "w2": "Second week",
+  "w2d": "8–13 June · U15–U19 (Cadete, Juvenil)",
+  "wa": "Both weeks",
+  "wad": "take part in both",
+  "s2": "2 · Club details",
+  "s2sub": "Contact details and registration contact person.",
+  "club": "Club name",
+  "cif": "Tax ID (CIF)",
+  "dir": "Club address",
+  "resp": "Contact person",
+  "tel": "Phone",
+  "email": "Email",
+  "email_ph": "we will send the confirmation here",
+  "conv": "Athletic Club partner club?",
+  "si": "Yes",
+  "no": "No",
+  "prov": "Province",
+  "otra": "Other",
+  "provsel": "Select province…",
+  "escudo": "Your club crest",
+  "escdrop": "<b>Upload your crest</b> · PNG with transparent background or SVG",
+  "esc_later": "I will add the crest later",
+  "hora": "Preferred start time",
+  "hora_ph": "e.g. 10:00",
+  "dia": "Start day",
+  "dia_sel": "Select day…",
+  "sem1c": "1st week",
+  "sem2c": "2nd week",
+  "wkt1": "1st week (1–6 Jun)",
+  "wkt2": "2nd week (8–13 Jun)",
+  "wkp1": "1st week prices",
+  "wkp2": "2nd week prices",
+  "s3": "3 · Teams per category",
+  "s3sub": "Indicate how many teams you register in each category and the number of players in each.",
+  "equipos0": "0 teams",
+  "eqN": "Team %1 · name",
+  "eq1jug": "Team 1 · no. of players",
+  "njug": "No. of players",
+  "ntec": "Coaching staff (max. 3 per team)",
+  "ntec_ph": "coaches, team manager…",
+  "tec": "staff",
+  "eq_ph": "e.g. %1 %2",
+  "s4": "4 · Registration packs",
+  "s4sub": "Each registration includes one player’s participation. Choose how many of each type (with or without companion tickets).",
+  "pack0": "No companion ticket",
+  "pack1": "+1 ticket · all inclusive",
+  "pack2": "+2 tickets · all inclusive",
+  "porins": "€ per registration",
+  "aviso_ent": "<b>Companion tickets:</b> after registering you can request changes from your <b>coordinator area</b>, always <b>before the deadline</b> set by the organisation. After that date availability is not guaranteed.",
+  "s5": "5 · Remarks",
+  "s5sub": "Anything important we should know? (optional)",
+  "obs_ph": "Tell us anything relevant…",
+  "s6": "6 · Consents",
+  "s6sub": "Required to process the registration.",
+  "s7": "7 · Registration summary",
+  "s7sub": "Review teams, tickets and total before continuing.",
+  "summary_wait": "Choose the week and whether your club is a partner to see the breakdown.",
+  "c1": "I have read and accept the privacy policy.",
+  "c1l": "See the privacy policy",
+  "c2": "I have read and accept the personal data processing.",
+  "c2l": "See the personal data processing",
+  "c3": "I have read and accept the publication and broadcasting terms.",
+  "c3l": "See the publication and broadcasting terms",
+  "legal": "The applicant consents to the publication or broadcasting on our Web Portal and APP, as well as on public or private television, social networks (Facebook, Twitter, Instagram, YouTube, etc.) and communication channels (WhatsApp, Telegram, etc.) of photographs and videos taken during AC CUP matches and/or events in which the players, coaches or officials appear, individually or in groups. The applicant is aware that there will be many clubs and attendees, so it is foreseeable that in some cases photographs or videos will be taken by private individuals at the event, and undertakes to make responsible and civic use of the photos and videos taken with regard to their dissemination on social networks and any other electronic media.",
+  "jug": "players",
+  "revisar": "Review registration",
+  "enviar": "Submit registration",
+  "enviando": "Sending…",
+  "crossbad": "You have <b>%1 players</b> but <b>%2 packs</b>. Each player needs one registration (pack): make sure they match.",
+  "crossok": "All good: <b>%1 players</b> and <b>%2 packs</b> match. You can continue.",
+  "v_alert": "Please review these fields: ",
+  "v_sem": "week",
+  "v_conv": "partner club",
+  "v_prov": "province",
+  "v_dia": "start day",
+  "v_esc": "crest",
+  "v_jug": "players",
+  "v_packs": "packs",
+  "v_nombres": "name of each team in %1",
+  "v_distintos": "different names in %1",
+  "v_cons": "consents",
+  "e_envio": "Could not submit: %1. Try again or write to info@accup.eus",
+  "e_red": "Network error. Write to info@accup.eus",
+  "ok_h": "Your registration has been received!",
+  "ok_reg": "Registration received · no. %1",
+  "ok_sub": "To confirm your place you have <b>15 days</b> to pay the full registration fee. We have sent this information to <b>%1</b>.",
+  "ok_total": "Total amount",
+  "ok_iban": "Account number (IBAN)",
+  "ok_benef": "Beneficiary",
+  "ok_conc": "Reference",
+  "ok_conc_v": "%1",
+  "ok_jp": "Players · packs",
+  "ok_area": "Access your private area →",
+  "ok_email_f": "your email",
+  "ok_club_f": "Club name",
+  "review_h": "8 · Review your registration",
+  "review_sub": "Check participants, tickets and the amount before confirming.",
+  "edit_review": "Edit registration",
+  "confirm_send": "Confirm and submit",
+  "review_club": "Club and contact person",
+  "review_part": "Participation",
+  "review_packs": "Registrations and tickets",
+  "review_summary": "Summary",
+  "review_staff": "staff",
+  "review_registrations": "registrations",
+  "review_entry": "ticket",
+  "review_entries": "tickets",
+  "review_none": "No packs selected",
+  "review_partner": "Partner club",
+  "review_general": "Non-partner club",
+  "review_purchase": "Review before confirming",
+  "review_people": "Teams and participants",
+  "review_categories": "Categories",
+  "review_team": "team",
+  "review_teams": "teams",
+  "review_ticket_total": "Total tickets",
+  "review_grand_total": "Registration total",
+  "review_price_note": "Each pack includes one player registration and the stated tickets. You can edit the details before confirming.",
+  "v_hora": "valid start time",
+  "duplicate_exists": "There is already an active registration for this club.",
+  "duplicate_intro": "To continue, briefly explain the reason for this additional registration.",
+  "duplicate_ph": "Reason for the additional registration",
+  "duplicate_edit": "Go back and edit",
+  "duplicate_confirm": "Confirm additional registration",
+  "duplicate_min": "reason for the additional registration (minimum 15 characters)",
+  "s8pay": "Payment method",
+  "s8paysub": "Choose how you want to pay for the registration.",
+  "payNow": "Confirm and pay",
+  "tariffConv": "Partner club rate",
+  "tariffGen": "Standard rate",
+  "perPack": "€ / registration",
+  "arrival": "Arrival day",
+  "crestUploading": "Uploading crest…",
+  "crestError": "The crest could not be uploaded. You can add it later.",
+  "addTeam": "Add team",
+  "removeTeam": "Remove",
+  "teams": "teams",
+  "team": "team",
+  "selectCategory": "Add a category…",
+  "week": "Week"
+ },
+ "julyForm": {
+  "title": "Your request",
+  "required": "Fields marked * are required.",
+  "club": "Club, academy or agency",
+  "country": "Country",
+  "city": "City",
+  "contact": "Contact person",
+  "email": "Email",
+  "phone": "Phone",
+  "teamsLabel": "Teams per category",
+  "teamsHint": "7-a-side: U9–U12 · 11-a-side: U13–U16",
+  "atLeastOne": "At least one team in any category.",
+  "perCategory": "For each category with teams, tell us the number of players and staff (coaches and team managers).",
+  "players": "Players",
+  "staff": "Staff",
+  "lodging": "Accommodation",
+  "lodgingOptions": [
+   "Level A · 4★ or superior 3★",
+   "Level B · 3★ or superior 2★",
+   "Level C · Hostel or group accommodation",
+   "Tournament only, no stay",
+   "We don’t know yet"
+  ],
+  "nights": "Nights",
+  "nightsOptions": [
+   "2 nights · Fri 2 and Sat 3",
+   "3 nights · from Thu 1",
+   "4 nights · from Wed 30 June",
+   "Other travel plan"
+  ],
+  "families": "Are families travelling?",
+  "familiesOptions": [
+   "Yes, with family pack (subject to conditions and availability)",
+   "No",
+   "We don’t know yet"
+  ],
+  "message": "Comments",
+  "send": "Send request",
+  "ok": "Request sent! We will send you the quote shortly.",
+  "categories": {
+   "benjamin": "U10",
+   "alevin": "U12",
+   "infantil": "U14",
+   "cadete": "U16"
+  }
+ },
+ "shop": {
+  "campusTitle": "Camps",
+  "campusLead": "Individual registrations for AC Football Experiences camps.",
+  "from": "From",
+  "soldOut": "Sold out",
+  "lastPlaces": "Last places",
+  "viewCampus": "View camp",
+  "dates": "Dates",
+  "location": "Venue",
+  "ages": "Ages",
+  "schedule": "Schedule",
+  "includes": "Includes",
+  "choose": "Choose",
+  "selectOption": "Select an option",
+  "participant": "Player details",
+  "firstName": "First name",
+  "lastName": "Last name",
+  "birthDate": "Date of birth",
+  "gender": "Gender",
+  "genderM": "Male",
+  "genderF": "Female",
+  "genderX": "Prefer not to say",
+  "shirtSize": "Shirt size",
+  "club": "Current club",
+  "position": "Position",
+  "medicalNotes": "Allergies or medical notes",
+  "addToCart": "Add registration",
+  "added": "Registration added to your cart",
+  "goToCart": "View cart",
+  "cart": "Cart",
+  "cartEmpty": "Your cart is empty.",
+  "browseCampus": "Browse camps",
+  "remove": "Remove",
+  "subtotal": "Subtotal",
+  "total": "Total",
+  "checkout": "Complete registration",
+  "continueShopping": "Keep adding",
+  "priceChanged": "Some prices or places have changed. Please review your cart.",
+  "unavailable": "Unavailable",
+  "checkoutTitle": "Complete registration",
+  "billing": "Payer details (parent or guardian)",
+  "dni": "ID / passport",
+  "email": "Email",
+  "phone": "Phone",
+  "address": "Address",
+  "city": "Town/city",
+  "postcode": "Postcode",
+  "state": "Province/region",
+  "country": "Country",
+  "notes": "Notes (optional)",
+  "payment": "Payment method",
+  "summary": "Summary",
+  "acceptTerms": "I have read and accept the registration terms and the privacy policy.",
+  "acceptImage": "I authorise the use of the minor’s images under the stated conditions.",
+  "acceptMarketing": "I’d like to receive news by email.",
+  "pay": "Go to payment",
+  "paying": "Connecting to the payment gateway…",
+  "secure": "Secure payment. You will be redirected to the gateway to complete it.",
+  "sequraPromo": "Or split it into 3 payments of {{amount}} with seQura",
+  "sequraNote": "Subject to seQura approval. No paperwork.",
+  "errors": {
+   "required": "Required field",
+   "email": "Invalid email",
+   "phone": "Invalid phone number",
+   "postcode": "Invalid postcode",
+   "dni": "Invalid ID number",
+   "date": "Invalid date",
+   "terms": "You must accept the terms",
+   "generic": "We couldn’t complete the operation. Please try again.",
+   "cart": "Your cart has changed: please review prices and places.",
+   "payment_method": "The selected payment method is not available.",
+   "upstream": "The payment system is not responding. Please try again in a few minutes."
+  },
+  "confirmTitle": "Your registration status",
+  "orderNumber": "Order no. {{number}}",
+  "statusPaid": "Payment complete! Your registration is confirmed.",
+  "statusPending": "Your payment is pending.",
+  "statusOnHold": "Registration recorded. We are waiting to receive your payment.",
+  "statusFailed": "The payment was not completed.",
+  "statusCancelled": "The order has been cancelled.",
+  "retryPay": "Retry payment",
+  "emailSent": "We have sent the confirmation to {{email}}.",
+  "orderNotFound": "We couldn’t find this order. Please check the link in your confirmation email.",
+  "backHome": "Back to home",
+  "mockTitle": "Simulated payment gateway",
+  "mockLead": "Test environment: no charge is made. This is how Redsys/seQura will behave once WordPress is connected.",
+  "mockOk": "Simulate successful payment",
+  "mockKo": "Simulate declined payment",
+  "method": "Method"
+ },
+ "common": {
+  "close": "Close",
+  "play": "Play video",
+  "notFound": "Page not found",
+  "loading": "Loading…"
+ }
+}

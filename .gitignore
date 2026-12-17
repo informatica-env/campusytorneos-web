@@ -1,0 +1,22 @@
+# dependencias
+/node_modules
+
+# next.js
+/.next/
+/out/
+/build
+*.tsbuildinfo
+next-env.d.ts
+
+# entornos: NUNCA subir claves (WooCommerce, contrasenas de aplicacion...)
+.env
+.env*.local
+.env.production
+
+# varios
+.DS_Store
+*.pem
+npm-debug.log*
+.vercel
+/coverage
+/test-results

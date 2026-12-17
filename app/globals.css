@@ -1,0 +1,539 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/*
+ * Sistema visual: estructura de cup.acfootballexperiences.eus con la identidad
+ * de Villarreal CF (amarillo #ffe715 + azul #003c6c, igual que villarrealcf-web).
+ * Colores y tipografias en variables: cambiar aqui cambia toda la web.
+ *
+ * El color de marca depende del fondo:
+ *   fondo oscuro (por defecto, .t-dark)  -> --brand amarillo, texto encima azul
+ *   fondo claro  (.t-light)              -> --brand azul, texto encima blanco
+ * Asi `text-brand`, `bg-brand`, `.btn`, `.kicker`... siempre se leen bien.
+ */
+
+:root {
+  --yellow: #ffe715;
+  --navy: #003c6c;
+  --navy-dark: #002a4a;
+  --bg: #001d36;
+  --bg-deep: #00172b;
+  --ink: #ffffff;
+  --brand: var(--yellow);
+  --brand-2: #f2d500;
+  --on-brand: var(--navy);
+  --muted: #b7c6d8;
+  --light: #f4f6f9;
+  --light-ink: var(--navy);
+  --light-muted: #4f6680;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* tokens que esperan los componentes de components/ui (shadcn) */
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --primary: var(--brand);
+  --primary-foreground: var(--on-brand);
+  --secondary: #0a3358;
+  --secondary-foreground: #fff;
+  --muted-foreground: var(--muted);
+  --accent: #0a3358;
+  --accent-foreground: #fff;
+  --destructive: #ff4d5a;
+  --border: #ffffff22;
+  --input: #ffffff33;
+  --ring: var(--brand);
+  --popover: var(--navy-dark);
+  --popover-foreground: #fff;
+  --card: var(--navy-dark);
+  --card-foreground: #fff;
+  --radius: 0.75rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--secondary);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --color-ink: var(--bg);
+  --color-brand: var(--brand);
+  --color-brand-dark: var(--brand-2);
+  --color-on-brand: var(--on-brand);
+  --color-yellow: var(--yellow);
+  --color-navy: var(--navy);
+  --color-navy-dark: var(--navy-dark);
+  --color-soft: var(--muted);
+  --color-paper: var(--light);
+  --color-paper-ink: var(--light-ink);
+  --font-sans: var(--font-akrobat), "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-akrobat), "Helvetica Neue", Arial, sans-serif;
+  --font-hand: var(--font-caveat), "Segoe Print", cursive;
+}
+
+* {
+  box-sizing: border-box;
+}
+html {
+  overflow-x: clip;
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+@layer base {
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+::selection {
+  background: var(--yellow);
+  color: var(--navy);
+}
+
+@layer components {
+  /* ---------- tipografia ---------- */
+  .kicker {
+    color: var(--brand);
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 18px;
+  }
+  .h-big {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(38px, 7vw, 108px);
+    letter-spacing: 0.01em;
+    line-height: 0.9;
+    text-transform: uppercase;
+  }
+  .h-big .red,
+  .rich .red {
+    color: var(--brand);
+  }
+  .h-big .muted {
+    color: #ffffff8c;
+  }
+  .lead {
+    margin-top: 24px;
+    max-width: 52ch;
+    font-size: clamp(16px, 2vw, 22px);
+    line-height: 1.55;
+    color: var(--muted);
+  }
+  .lead b {
+    color: var(--ink);
+  }
+  .hand {
+    font-family: var(--font-hand);
+    font-weight: 500;
+  }
+
+  /* ---------- botones ---------- */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    background: var(--brand);
+    color: var(--on-brand);
+    padding: 13px 26px;
+    border-radius: 40px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    font-size: 14px;
+    text-transform: uppercase;
+    border: 1.6px solid transparent;
+    cursor: pointer;
+    transition:
+      transform 0.3s var(--ease),
+      background 0.3s,
+      color 0.3s,
+      border-color 0.3s;
+  }
+  .btn:hover {
+    transform: translateY(-2px);
+    background: var(--brand-2);
+  }
+  .btn:disabled {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+  .btn--ghost {
+    background: transparent;
+    border-color: rgba(255, 255, 255, 0.75);
+    color: #fff;
+  }
+  .btn--ghost:hover {
+    background: #fff;
+    color: var(--bg);
+  }
+  .btn--line {
+    background: transparent;
+    border-color: currentColor;
+    color: inherit;
+  }
+  .btn--line:hover {
+    background: var(--light-ink);
+    color: #fff;
+  }
+
+  /* ---------- secciones ---------- */
+  .sec {
+    padding: 14vh 6vw;
+    position: relative;
+    isolation: isolate;
+  }
+  .sec--dark {
+    background: var(--bg-deep);
+  }
+  /* contexto oscuro dentro de uno claro (p. ej. resumen lateral) */
+  .t-dark {
+    --brand: var(--yellow);
+    --brand-2: #f2d500;
+    --on-brand: var(--navy);
+  }
+  .t-light {
+    --brand: var(--navy);
+    --brand-2: var(--navy-dark);
+    --on-brand: #ffffff;
+    background: var(--light);
+    color: var(--light-ink);
+  }
+  .t-light .h-big .muted {
+    color: color-mix(in srgb, var(--navy) 50%, transparent);
+  }
+  /* palabras destacadas sobre claro: subrayado amarillo de marca */
+  .t-light .h-big .red,
+  .t-light .rich .red {
+    color: var(--navy);
+    background: linear-gradient(transparent 58%, var(--yellow) 58%, var(--yellow) 92%, transparent 92%);
+  }
+  .t-light .h-big {
+    color: var(--light-ink);
+  }
+  .t-light .lead {
+    color: var(--light-muted);
+  }
+  .t-light .lead b {
+    color: var(--light-ink);
+  }
+  .t-yellow {
+    --brand: var(--navy);
+    --brand-2: var(--navy-dark);
+    --on-brand: #ffffff;
+    background: radial-gradient(130% 110% at 50% -10%, #fff46b 0%, #ffe715 38%, #f5d000 75%, #e2b800 100%);
+    color: var(--navy);
+  }
+  .t-yellow .lead {
+    color: color-mix(in srgb, var(--navy) 82%, transparent);
+  }
+  .t-yellow .h-big .muted {
+    color: color-mix(in srgb, var(--navy) 55%, transparent);
+  }
+  .t-yellow .kicker {
+    color: var(--navy);
+    opacity: 0.85;
+  }
+  .t-yellow .h-big .red {
+    color: #fff;
+    -webkit-text-stroke: 0;
+    text-shadow: 0 2px 0 var(--navy);
+  }
+  .chip {
+    border: 1px solid #ffffff33;
+    border-radius: 40px;
+    padding: 12px 22px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-size: 14px;
+    background: #ffffff0a;
+  }
+
+  /* ---------- categorias ---------- */
+  .datecard {
+    border: 1px solid #00000014;
+    border-radius: 20px;
+    padding: 32px;
+    background: #fff;
+    color: var(--light-ink);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+  }
+  .cat {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #00000012;
+    border-radius: 12px;
+    padding: 8px 10px;
+    background: #faf9f6;
+  }
+  .cat__age {
+    flex: 0 0 auto;
+    min-width: 44px;
+    text-align: center;
+    border-radius: 8px;
+    padding: 6px 6px;
+    color: #fff;
+    background: var(--light-ink);
+    font-weight: 700;
+    font-size: 14px;
+  }
+  .cat--fem .cat__age {
+    background: var(--yellow);
+    color: var(--navy);
+  }
+
+  /* ---------- "documentos" de la estructura ---------- */
+  .doc {
+    position: relative;
+    background: #fbfaf7;
+    color: var(--light-ink);
+    border-radius: 6px;
+    box-shadow: 0 26px 50px rgba(0, 20, 40, 0.35);
+    overflow: hidden;
+  }
+  .doc__big {
+    font-family: var(--font-display);
+    font-weight: 900;
+    line-height: 0.85;
+    text-transform: uppercase;
+  }
+
+  /* ---------- formularios ---------- */
+  /* campo simple para fondos claros (tienda, inscripcion) */
+  .inp {
+    width: 100%;
+    min-height: 46px;
+    background: #fff;
+    border: 1px solid #003c6c26;
+    border-radius: 12px;
+    padding: 10px 12px;
+    color: var(--navy);
+    font: inherit;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .inp:focus {
+    border-color: var(--brand);
+    box-shadow: 0 0 0 3px #003c6c22;
+  }
+  .inp[aria-invalid="true"] {
+    border-color: var(--brand);
+  }
+  .fld {
+    position: relative;
+    display: block;
+  }
+  .fld input,
+  .fld textarea,
+  .fld select {
+    width: 100%;
+    background: #ffffff0d;
+    border: 1px solid #ffffff2b;
+    border-radius: 12px;
+    padding: 22px 14px 8px;
+    color: inherit;
+    font: inherit;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .fld textarea {
+    min-height: 120px;
+    resize: vertical;
+  }
+  .fld select {
+    appearance: none;
+  }
+  .fld select option {
+    color: #111;
+  }
+  .fld input:focus,
+  .fld textarea:focus,
+  .fld select:focus {
+    border-color: var(--brand);
+  }
+  .fld > span {
+    position: absolute;
+    left: 15px;
+    top: 15px;
+    font-size: 15px;
+    color: var(--muted);
+    pointer-events: none;
+    transition: all 0.2s var(--ease);
+  }
+  .fld input:focus + span,
+  .fld input:not(:placeholder-shown) + span,
+  .fld textarea:focus + span,
+  .fld textarea:not(:placeholder-shown) + span,
+  .fld select + span {
+    top: 6px;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .fld [aria-invalid="true"] {
+    border-color: var(--destructive);
+  }
+  .t-light .fld input,
+  .t-light .fld textarea,
+  .t-light .fld select {
+    background: #fff;
+    border-color: #003c6c26;
+  }
+  .t-light .fld > span {
+    color: #6b7f95;
+  }
+  .req {
+    color: var(--brand);
+    font-style: normal;
+  }
+  .chk {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 14px;
+    line-height: 1.45;
+    cursor: pointer;
+  }
+  .chk input {
+    margin-top: 3px;
+    width: 18px;
+    height: 18px;
+    accent-color: var(--brand);
+    flex: 0 0 auto;
+  }
+  .rc {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    border: 1.5px solid #ffffff26;
+    border-radius: 14px;
+    padding: 14px 16px;
+    cursor: pointer;
+    transition:
+      border-color 0.2s,
+      background 0.2s;
+  }
+  .rc:has(input:checked) {
+    border-color: var(--brand);
+    background: color-mix(in srgb, var(--brand) 12%, transparent);
+  }
+  .rc input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  /* ---------- contenido de WordPress (legales) ---------- */
+  .wp-content {
+    color: #d3deea;
+    line-height: 1.7;
+    font-size: 17px;
+  }
+  .wp-content h2,
+  .wp-content h3,
+  .wp-content h4 {
+    color: #fff;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 2em 0 0.6em;
+    line-height: 1.15;
+  }
+  .wp-content h2 {
+    font-size: 1.6em;
+  }
+  .wp-content h3 {
+    font-size: 1.3em;
+  }
+  .wp-content p,
+  .wp-content ul,
+  .wp-content ol,
+  .wp-content table {
+    margin: 0 0 1em;
+  }
+  .wp-content ul {
+    list-style: disc;
+    padding-left: 1.4em;
+  }
+  .wp-content ol {
+    list-style: decimal;
+    padding-left: 1.4em;
+  }
+  .wp-content a {
+    color: var(--brand);
+    text-decoration: underline;
+  }
+  .wp-content table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+  }
+  .wp-content td,
+  .wp-content th {
+    border: 1px solid #ffffff26;
+    padding: 8px;
+    vertical-align: top;
+  }
+}
+
+/* ---------- aparicion al hacer scroll (components/site/RevealObserver) ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.9s var(--ease),
+    transform 0.9s var(--ease);
+}
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* scroll horizontal sin barra (galeria, recorrido) */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
