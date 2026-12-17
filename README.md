@@ -45,6 +45,6 @@ página de pago de WooCommerce (`order-pay`), donde el plugin de cada pasarela h
 
 ## Pendiente
 
-- **Logo**: `public/images/logo-campus-y-torneos.png` es provisional. Hay que sustituirlo por el logo oficial con el mismo nombre.
+- **Logo**: `public/images/logo-campus-y-torneos{,-azul,-blanco}.png` (amarillo para fondos oscuros, azul para claros, blanco para color/fotos).
 - **Imágenes y textos de prueba**: vienen de la web de referencia (AC CUP). Se sustituyen al cargar el contenido real en WordPress.
 - Textos legales de prueba solo en castellano.

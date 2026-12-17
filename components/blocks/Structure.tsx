@@ -1,5 +1,5 @@
 import type { StructureBlock, StructureCard } from "@/types/content";
-import { asset, LOGO_SHIELD, LOGO_V } from "@/lib/assets";
+import { asset, LOGO_V, SITE_LOGO_BLUE } from "@/lib/assets";
 import { Rich } from "@/components/site/Rich";
 import Pic from "@/components/site/Pic";
 import { cn } from "@/lib/utils";
@@ -36,7 +36,7 @@ function Card({ card }: { card: StructureCard }) {
           <div className="flex-1 p-6">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={asset(LOGO_SHIELD)} alt="" className="h-8 w-auto" />
+              <img src={asset(SITE_LOGO_BLUE)} alt="" className="h-8 w-auto" />
               <span>AC CUP 2027</span>
               <span className="ml-auto rounded bg-brand px-2 py-1 text-on-brand">{card.tag}</span>
             </div>
@@ -61,7 +61,7 @@ function Card({ card }: { card: StructureCard }) {
           </div>
           <div className="relative">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={asset(LOGO_SHIELD)} alt="" className="absolute right-0 top-0 h-12 w-auto rounded border-2 border-dashed border-[#002a4a33] p-1" />
+            <img src={asset(SITE_LOGO_BLUE)} alt="" className="absolute right-0 top-0 h-12 w-auto rounded border-2 border-dashed border-[#002a4a33] p-1" />
             <div className="doc__big mt-10 text-7xl text-brand">{card.big}</div>
             <h3 className="text-xl font-bold uppercase">{card.title}</h3>
             <p className="hand mt-2 text-xl leading-tight text-[#2b3a8a]">{card.text}</p>

@@ -17,7 +17,9 @@ export function asset(src: string | undefined | null): string {
  * Sustituye a los escudos de AC CUP de la web de referencia en cabecera,
  * portada, pie y marcas de agua.
  */
-export const SITE_LOGO = "/images/logo-campus-y-torneos.png";
+export const SITE_LOGO = "/images/logo-campus-y-torneos.png"; // amarillo: fondos oscuros
+export const SITE_LOGO_BLUE = "/images/logo-campus-y-torneos-azul.png"; // fondos claros
+export const SITE_LOGO_WHITE = "/images/logo-campus-y-torneos-blanco.png"; // fondos de color o fotos
 export const SITE_NAME = "Villarreal CF · Campus y Torneos";
 export const LOGO_SHIELD = SITE_LOGO;
 export const LOGO_V = SITE_LOGO;
